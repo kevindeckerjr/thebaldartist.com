@@ -214,6 +214,26 @@
   /* Each piece fades in over half a second, rests one second,
      then crossfades into the next; six pieces make a 9s loop,
      a change every 1.5 seconds. */
+  .collection-shade{
+    position:absolute;inset:0;z-index:1;border-radius:inherit;pointer-events:none;
+    background:
+      linear-gradient(180deg,rgba(0,0,0,.30) 0%,rgba(0,0,0,.16) 38%,rgba(0,0,0,.58) 100%),
+      radial-gradient(78% 88% at 50% 52%,rgba(0,0,0,.08),rgba(0,0,0,.34) 100%);
+  }
+  .collection-door .name,
+  .collection-door .sub{
+    display:block;position:relative;z-index:3;
+    text-shadow:0 2px 18px rgba(0,0,0,.72),0 1px 3px rgba(0,0,0,.8);
+  }
+  .collection-door .sub{color:rgba(245,245,247,.78)}
+  @media (min-width:760px){
+    .collection-door{min-height:168px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .rotator img{transition:none}
+    .rotator img:first-child{opacity:1}
+  }
+
 </style>
 </head>
 <body>
