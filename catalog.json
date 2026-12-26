@@ -1,0 +1,136 @@
+{
+ "updated": "2026-12-26",
+ "currency": "USD",
+ "items": [
+  {
+   "id": "merch-core-five-draft-bear-paw-trucker-richardson-112",
+   "title": "Core Five Draft \u2014 Bear Paw Trucker (Richardson 112)",
+   "price": 34.0,
+   "type": "merch",
+   "image": "assets/shop/core-five-draft-bear-paw-trucker-richardson-112.jpg",
+   "buy_url": "https://thebaldartist.printify.me/product/36678524",
+   "source": "printify"
+  },
+  {
+   "id": "merch-the-bald-artist-unisex-midweight-softstyle-fleece-",
+   "title": "The Bald Artist Unisex Midweight Softstyle Fleece Crewneck Sweatshirt",
+   "price": 46.0,
+   "type": "merch",
+   "image": "assets/shop/the-bald-artist-unisex-midweight-softstyle-fleece-crewneck-s.jpg",
+   "buy_url": "https://thebaldartist.printify.me/product/35990832",
+   "source": "printify"
+  },
+  {
+   "id": "merch-the-bald-artist-embroidered-flat-bill-snapback-hat",
+   "title": "The Bald Artist Embroidered Flat Bill Snapback Hat with Icon Graphic",
+   "price": 29.0,
+   "type": "merch",
+   "image": "assets/shop/the-bald-artist-embroidered-flat-bill-snapback-hat-with-icon.jpg",
+   "buy_url": "https://thebaldartist.printify.me/product/35955866",
+   "source": "printify"
+  },
+  {
+   "id": "merch-the-bearded-artist-classic-silhouette-full-zip-hoo",
+   "title": "The Bearded Artist classic Silhouette Full-Zip Hoodie",
+   "price": 58.0,
+   "type": "merch",
+   "image": "assets/shop/the-bearded-artist-classic-silhouette-full-zip-hoodie.jpg",
+   "buy_url": "https://thebaldartist.printify.me/product/35933825",
+   "source": "printify"
+  },
+  {
+   "id": "merch-daddy-s-towing-metal-art-sign-vintage-recovery-roa",
+   "title": "Daddy\u2019s Towing Metal Art Sign \u2013 Vintage Recovery & Roadside Service Decor",
+   "price": 110.0,
+   "type": "merch",
+   "image": "assets/shop/daddy-s-towing-metal-art-sign-vintage-recovery-amp-roadside-.jpg",
+   "buy_url": "https://thebaldartist.printify.me/product/35932872",
+   "source": "printify"
+  },
+  {
+   "id": "merch-the-artist-s-eyes-canvas-wall-art-striking-blue-ey",
+   "title": "The Artist\u2019s Eyes -Canvas Wall Art \u2013 Striking Blue Eyes Portrait",
+   "price": 58.0,
+   "type": "merch",
+   "image": "assets/shop/the-artist-s-eyes-canvas-wall-art-striking-blue-eyes-portrai.jpg",
+   "buy_url": "https://thebaldartist.printify.me/product/35885292",
+   "source": "printify"
+  },
+  {
+   "id": "merch-clouds-duffel-bag",
+   "title": "Clouds Duffel Bag",
+   "price": 84.0,
+   "type": "merch",
+   "image": "assets/shop/clouds-duffel-bag.jpg",
+   "buy_url": "https://thebaldartist.printify.me/product/35885085",
+   "source": "printify"
+  },
+  {
+   "id": "merch-clouds-poly-twill-pillow",
+   "title": "Clouds Poly Twill Pillow",
+   "price": 27.0,
+   "type": "merch",
+   "image": "assets/shop/clouds-poly-twill-pillow.jpg",
+   "buy_url": "https://thebaldartist.printify.me/product/35824317",
+   "source": "printify"
+  },
+  {
+   "id": "merch-unisex-heavyweight-hooded-sweatshirt",
+   "title": "Unisex Heavyweight Hooded Sweatshirt",
+   "price": 64.0,
+   "type": "merch",
+   "image": "assets/shop/unisex-heavyweight-hooded-sweatshirt.jpg",
+   "buy_url": "https://thebaldartist.printify.me/product/35823911",
+   "source": "printify"
+  },
+  {
+   "id": "merch-bear-man-men-s-boxer-briefs-aop",
+   "title": "Bear Man - Men's Boxer Briefs (AOP)",
+   "price": 40.0,
+   "type": "merch",
+   "image": "assets/shop/bear-man-men-s-boxer-briefs-aop.jpg",
+   "buy_url": "https://thebaldartist.printify.me/product/35823737",
+   "source": "printify"
+  },
+  {
+   "id": "digital-ai-productivity-playbook",
+   "title": "AI Productivity Playbook",
+   "price": 7.0,
+   "type": "digital",
+   "image": "assets/shop/digital-ai-productivity-playbook.jpg",
+   "buy_url": "https://the-bald-artist-shop.square.site/product/ai-productivity-playbook/4VSVXD26FBA3OWBDQFURAGO7",
+   "source": "square",
+   "description": "AI Productivity Playbook, 110 pages, 36 chapters. PDF delivered by email."
+  },
+  {
+   "id": "digital-digital-downloads-bundle",
+   "title": "Digital Downloads Bundle",
+   "price": 10.0,
+   "type": "digital",
+   "image": "assets/shop/digital-bundle.jpg",
+   "buy_url": "https://the-bald-artist-shop.square.site/product/digital-downloads-bundle/TE2NINMBHSM3VY62PRSCVHOF",
+   "source": "square",
+   "description": "All three guides together: AI Productivity Playbook, Soft Foods Caregiver Cookbook, Senior Nutrition Guide."
+  },
+  {
+   "id": "digital-senior-nutrition-guide",
+   "title": "Senior Nutrition Guide",
+   "price": 4.0,
+   "type": "digital",
+   "image": "assets/shop/digital-senior-nutrition-guide.jpg",
+   "buy_url": "https://the-bald-artist-shop.square.site/product/senior-nutrition-guide/52FUBZBIJTHDEQKRUFZQGHAJ",
+   "source": "square",
+   "description": "Senior Nutrition Guide for Caregivers, 23 pages. PDF delivered by email."
+  },
+  {
+   "id": "digital-soft-foods-caregiver-cookbook",
+   "title": "Soft Foods Caregiver Cookbook",
+   "price": 6.0,
+   "type": "digital",
+   "image": "assets/shop/digital-soft-foods-cookbook.jpg",
+   "buy_url": "https://the-bald-artist-shop.square.site/product/soft-foods-caregiver-cookbook/HVNBEZDLY35AQBYMV4NWMZ67",
+   "source": "square",
+   "description": "Soft Foods Caregiver Cookbook, 62 pages, 51 recipes. PDF delivered by email."
+  }
+ ]
+}
