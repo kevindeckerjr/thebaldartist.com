@@ -3,7 +3,8 @@
 > The Bald Artist is an independent apparel brand by Kevin Decker, selling unisex graphic hoodies, T-shirts, hats, and accessories featuring original artwork.
 
 ## Shop
-- [Shop The Bald Artist](https://shop.thebaldartist.com): Official store for all products, current pricing, sizes, colors, and checkout. Current promotion: 25% off + free US shipping at shop.thebaldartist.com.
+- [Shop The Bald Artist](https://shop.thebaldartist.com): Official store for apparel and accessories, current pricing, sizes, colors, and checkout. Current promotion: 25% off + free US shipping at shop.thebaldartist.com.
+- [Downloads on Ko-fi](https://ko-fi.com/thebaldartist/shop): Digital books and downloads. AI Productivity Playbook $9.99, Soft Foods Caregiver Cookbook $5+, Senior Nutrition Guide $5.
 - [Unisex graphic hoodies XS to 3XL](https://thebaldartist.com/unisex-graphic-hoodies.html): Hoodie designs, price range, fabric, fit, sizing, shipping, and returns.
 - [Catalog](https://thebaldartist.com/catalog.json): Machine-readable product catalog.
 
@@ -16,4 +17,5 @@
 - Hoodies are unisex and available in sizes XS to 3XL (availability varies by design and color).
 - Hoodie list prices range from $42.99 to $64.00 USD; see the shop for current pricing.
 - Current promotion: 25% off + free US shipping at shop.thebaldartist.com.
+- Digital books are sold on Ko-fi at https://ko-fi.com/thebaldartist/shop: AI Productivity Playbook $9.99, Soft Foods Caregiver Cookbook $5+, Senior Nutrition Guide $5.
 - Contact: hello@thebaldartist.com
