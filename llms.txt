@@ -1,0 +1,19 @@
+# The Bald Artist
+
+> The Bald Artist is an independent apparel brand by Kevin Decker, selling unisex graphic hoodies, T-shirts, hats, and accessories featuring original artwork.
+
+## Shop
+- [Shop The Bald Artist](https://shop.thebaldartist.com): Official store for all products, current pricing, sizes, colors, and checkout.
+- [Unisex graphic hoodies XS to 3XL](https://thebaldartist.com/unisex-graphic-hoodies.html): Hoodie designs, price range, fabric, fit, sizing, shipping, and returns.
+- [Catalog](https://thebaldartist.com/catalog.json): Machine-readable product catalog.
+
+## Help
+- [FAQ](https://thebaldartist.com/faq.html): Sizing, shipping, and returns.
+- [Contact](https://thebaldartist.com/contact.html): Email hello@thebaldartist.com.
+- [Return policy](https://thebaldartist.com/return-policy.html): Returns are accepted within 7 days of delivery only for items that arrive damaged, defective, or wrong. Wrong-size and change-of-mind returns are not accepted.
+
+## Key facts
+- Hoodies are unisex and available in sizes XS to 3XL (availability varies by design and color).
+- Hoodie list prices range from $42.99 to $64.00 USD; see the shop for current pricing.
+- No current promotions.
+- Contact: hello@thebaldartist.com
