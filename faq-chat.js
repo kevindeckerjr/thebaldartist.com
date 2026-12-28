@@ -1,11 +1,11 @@
 (function(){
 var answers={
  sizing:"Hoodies are unisex/classic fit, XS to 3XL depending on design and color. Size up for a looser fit or if you are between sizes, and compare the measurements on our hoodies page with a hoodie you own. Wrong-size returns are not accepted, so please check carefully.",
- shipping:"Products are made to order. Shipping options, costs, and delivery estimates are shown on the product page and calculated at checkout at shop.thebaldartist.com based on your delivery address.",
+ shipping:"Current promotion: 25% off + free US shipping at shop.thebaldartist.com. Products are made to order; delivery estimates are shown on the product page and at checkout.",
  returns:"Returns are accepted within 7 days of delivery only for items that arrive damaged, defective, or wrong. Wrong-size and change-of-mind returns are not accepted. Email hello@thebaldartist.com within 7 days with your order number and photos.",
  contact:"You can email us at hello@thebaldartist.com. Please include your order number if your question is about an order.",
- promo:"No current promotions.",
- price:"Hoodie list prices range from $42.99 to $64.00 USD. See shop.thebaldartist.com for current pricing. No current promotions."
+ promo:"Current promotion: 25% off + free US shipping at shop.thebaldartist.com.",
+ price:"Hoodie list prices range from $42.99 to $64.00 USD. Current promotion: 25% off + free US shipping at shop.thebaldartist.com."
 };
 var mascot='<svg width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="Bald bearded robot artist mascot"><circle cx="32" cy="32" r="30" fill="#fff" stroke="#000" stroke-width="3"/><line x1="32" y1="6" x2="32" y2="14" stroke="#000" stroke-width="3"/><circle cx="32" cy="5" r="3" fill="#000"/><rect x="16" y="14" width="32" height="34" rx="10" fill="#fff" stroke="#000" stroke-width="3"/><rect x="11" y="26" width="5" height="10" fill="#000"/><rect x="48" y="26" width="5" height="10" fill="#000"/><circle cx="25" cy="26" r="3" fill="#000"/><circle cx="39" cy="26" r="3" fill="#000"/><path d="M17 34 Q19 54 32 57 Q45 54 47 34 Q42 44 32 44 Q22 44 17 34Z" fill="#000"/><path d="M27 36 Q32 40 37 36" fill="none" stroke="#fff" stroke-width="2"/></svg>';
 var style=document.createElement('style');
@@ -13,7 +13,7 @@ style.textContent='#tba-chat-btn{position:fixed;right:16px;bottom:16px;z-index:9
 document.head.appendChild(style);
 var btn=document.createElement('button');btn.id='tba-chat-btn';btn.innerHTML=mascot+'<span>Ask The Bald Artist</span>';btn.setAttribute('aria-label','Open FAQ chat');
 var box=document.createElement('section');box.id='tba-chat';box.hidden=true;box.setAttribute('aria-label','FAQ chat');
-box.innerHTML='<header>'+mascot+'<div><strong>Hey friend!</strong><br>I am the Bald Artist bot. Ask me about sizing, shipping, returns, or contact.</div></header><div class="msgs" aria-live="polite"><div class="msg">Hey friend! Welcome to The Bald Artist. How can I help - sizing, shipping, returns, or contact? You can also email <a href="mailto:hello@thebaldartist.com">hello@thebaldartist.com</a>.</div></div><div class="quick"><button data-k="sizing">Sizing</button><button data-k="shipping">Shipping</button><button data-k="returns">Returns</button><button data-k="contact">Contact</button></div><form><input aria-label="Ask a question" placeholder="Type sizing, shipping, returns..."><button>Send</button></form>';
+box.innerHTML='<header>'+mascot+'<div><strong>Hey friend!</strong><br>I am the Bald Artist bot. Ask me about sizing, shipping, returns, or contact.</div></header><div class="msgs" aria-live="polite"><div class="msg">Hey friend! Welcome to The Bald Artist. Current promotion: 25% off + free US shipping at shop.thebaldartist.com. How can I help - sizing, shipping, returns, or contact? You can also email <a href="mailto:hello@thebaldartist.com">hello@thebaldartist.com</a>.</div></div><div class="quick"><button data-k="sizing">Sizing</button><button data-k="shipping">Shipping</button><button data-k="returns">Returns</button><button data-k="contact">Contact</button></div><form><input aria-label="Ask a question" placeholder="Type sizing, shipping, returns..."><button>Send</button></form>';
 document.body.appendChild(btn);document.body.appendChild(box);
 var msgs=box.querySelector('.msgs');
 function say(text){var d=document.createElement('div');d.className='msg';d.innerHTML=text.replace(/hello@thebaldartist\.com/g,'<a href="mailto:hello@thebaldartist.com">hello@thebaldartist.com</a>');msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
