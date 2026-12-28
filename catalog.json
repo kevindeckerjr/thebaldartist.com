@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "currency": "USD",
  "items": [
   {
@@ -95,41 +95,31 @@
   {
    "id": "digital-ai-productivity-playbook",
    "title": "AI Productivity Playbook",
-   "price": 7.0,
+   "price": 9.99,
    "type": "digital",
    "image": "assets/shop/digital-ai-productivity-playbook.jpg",
-   "buy_url": "https://the-bald-artist-shop.square.site/product/ai-productivity-playbook/4VSVXD26FBA3OWBDQFURAGO7",
-   "source": "square",
+   "buy_url": "https://ko-fi.com/thebaldartist/shop",
+   "source": "ko-fi",
    "description": "AI Productivity Playbook, 110 pages, 36 chapters. PDF delivered by email."
-  },
-  {
-   "id": "digital-digital-downloads-bundle",
-   "title": "Digital Downloads Bundle",
-   "price": 10.0,
-   "type": "digital",
-   "image": "assets/shop/digital-bundle.jpg",
-   "buy_url": "https://the-bald-artist-shop.square.site/product/digital-downloads-bundle/TE2NINMBHSM3VY62PRSCVHOF",
-   "source": "square",
-   "description": "All three guides together: AI Productivity Playbook, Soft Foods Caregiver Cookbook, Senior Nutrition Guide."
   },
   {
    "id": "digital-senior-nutrition-guide",
    "title": "Senior Nutrition Guide",
-   "price": 4.0,
+   "price": 5.0,
    "type": "digital",
    "image": "assets/shop/digital-senior-nutrition-guide.jpg",
-   "buy_url": "https://the-bald-artist-shop.square.site/product/senior-nutrition-guide/52FUBZBIJTHDEQKRUFZQGHAJ",
-   "source": "square",
+   "buy_url": "https://ko-fi.com/thebaldartist/shop",
+   "source": "ko-fi",
    "description": "Senior Nutrition Guide for Caregivers, 23 pages. PDF delivered by email."
   },
   {
    "id": "digital-soft-foods-caregiver-cookbook",
    "title": "Soft Foods Caregiver Cookbook",
-   "price": 6.0,
+   "price": 5.0,
    "type": "digital",
    "image": "assets/shop/digital-soft-foods-cookbook.jpg",
-   "buy_url": "https://the-bald-artist-shop.square.site/product/soft-foods-caregiver-cookbook/HVNBEZDLY35AQBYMV4NWMZ67",
-   "source": "square",
+   "buy_url": "https://ko-fi.com/thebaldartist/shop",
+   "source": "ko-fi",
    "description": "Soft Foods Caregiver Cookbook, 62 pages, 51 recipes. PDF delivered by email."
   }
  ]
